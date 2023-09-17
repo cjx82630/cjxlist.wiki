@@ -1,6 +1,9 @@
 ※※※uBlock Origin和uBlock不是同一款扩展！！！※※※
+
 不推荐Adblock Plus和Adblock。
+
 AdGuard可以使用。
+
 严禁使用ADSafe、清网卫士、广告过滤大师、广告净化器、广告终结者！！！
 
 uBlock Origin安装：
