@@ -7,9 +7,7 @@ AdGuard可以使用。
 严禁使用ADSafe、清网卫士、广告过滤大师、广告净化器、广告终结者！！！
 
 
-
 uBlock Origin安装：
-
 
 
 官网：https://github.com/gorhill/uBlock/releases（半墙）
@@ -23,13 +21,11 @@ Chrome：https://chrome.google.com/webstore/detail/cjpalhdlnbpafiamejdnhcphjbkei
 ★Edge★：https://microsoftedge.microsoft.com/addons/detail/odfafepnkmbhccpbejgmiehpchacaeak
 
 
-
 Chromium离线1：https://www.crx4chrome.com/crx/31931/
 
 Chromium离线2：https://chrome.zzzmh.cn/info?token=cjpalhdlnbpafiamejdnhcphjbkeiagm
 
 Chromium离线3：https://www.gugeapps.net/webstore/detail/empty-title/cjpalhdlnbpafiamejdnhcphjbkeiagm
-
 
 
 ★CRXsoso提供的镜像★：
@@ -41,12 +37,11 @@ Edge：https://www.crxsoso.com/addon/detail/odfafepnkmbhccpbejgmiehpchacaeak
 Firefox：https://www.crxsoso.com/firefox/detail/ublock-origin
 
 
-
 ========================================================================
 
 
-
 ★※※※规则订阅※※※★：
+
 
 CJX全家桶：
 
@@ -66,6 +61,7 @@ https://gcore.jsdelivr.net/gh/cjx82630/cjxlist/cjx-annoyance.txt
 
 https://gcore.jsdelivr.net/gh/cjx82630/cjxlist/cjx-ublock.txt
 
+
 乘风规则：
 
 发布页：https://github.com/xinggsf/Adblock-Plus-Rule（半墙）
@@ -73,11 +69,11 @@ https://gcore.jsdelivr.net/gh/cjx82630/cjxlist/cjx-ublock.txt
 发布页镜像：https://githubfast.com/xinggsf/Adblock-Plus-Rule
 
 规则订阅：
-
 https://gcore.jsdelivr.net/gh/xinggsf/Adblock-Plus-Rule@master/rule.txt
 
 https://gcore.jsdelivr.net/gh/xinggsf/Adblock-Plus-Rule@master/mv.txt
 
+https://gcore.jsdelivr.net/gh/xinggsf/Adblock-Plus-Rule/minority-mv.txt
 
 
 ※※订阅方法：右键uBlock Origin扩展图标，点击扩展选项，找到「规则列表」，往下拉，勾选「自定义」，粘贴以下内容※※：
@@ -96,6 +92,15 @@ https://gcore.jsdelivr.net/gh/xinggsf/Adblock-Plus-Rule@master/rule.txt
 
 https://gcore.jsdelivr.net/gh/xinggsf/Adblock-Plus-Rule@master/mv.txt
 
+https://gcore.jsdelivr.net/gh/xinggsf/Adblock-Plus-Rule/minority-mv.txt
+
 https://gcore.jsdelivr.net/gh/runningcheese/RunningCheese-Firefox/Restore/Adblock_Watermark.txt
 
 https://gcore.jsdelivr.net/gh/runningcheese/RunningCheese-Firefox/Restore/Adblock_Popup.txt
+
+https://www.i-dont-care-about-cookies.eu/abp/
+
+https://cdn.jsdelivr.net/gh/yourduskquibbles/webannoyances/ultralist.txt
+
+
+
